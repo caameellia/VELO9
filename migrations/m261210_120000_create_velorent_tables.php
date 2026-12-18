@@ -67,7 +67,7 @@ class m261210_120000_create_velorent_tables extends Migration
         ]);
         $this->batchInsert('bike_status', ['id', 'status'], [[1, 'Доступен'], [2, 'В аренде'], [3, 'На обслуживании']]);
         $this->batchInsert('rental_status', ['id', 'status'], [[1, 'Забронирована'], [2, 'Активна'], [3, 'Завершена'], [4, 'Отменена']]);
-        $this->batchInsert('role', ['id', 'name'], [[1, 'Клиент'], [2, 'Администратор']]);
+        $this->batchInsert('role', ['id', 'name'], [[1, 'admin'], [2, 'user']]);
         $this->insert('user', [
             'id' => 1, 'email' => 'client@example.test',
             'password_hash' => Yii::$app->security->generatePasswordHash('VeloTest2026!'),
