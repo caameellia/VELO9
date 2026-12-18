@@ -1,0 +1,2 @@
+<?php use yii\helpers\Html; ?>
+<div class="row"><?php foreach ([['forest','Лесная тропа','8 км · лёгкий'],['lake','Вдоль озера','12 км · средний'],['park','Зелёный парк','5 км · лёгкий']] as $r): ?><div class="col-md-4 mb-3"><article class="eco-card route-card"><?= Html::img('@web/images/'.$r[0].'.jpg',['alt'=>$r[1]]) ?><div class="route-copy"><h3><?= $r[1] ?></h3><p><?= $r[2] ?></p></div></article></div><?php endforeach; ?></div>

@@ -1,0 +1,89 @@
+/* Практика 9. Плавное появление страниц и анимация кнопки. */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes pulseThreeSteps {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(22, 101, 52, 0.6);
+    }
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 12px rgba(22, 101, 52, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(22, 101, 52, 0);
+    }
+}
+
+.pulse-button {
+    animation: pulseThreeSteps 2s infinite;
+}
+
+/* Ошибки валидации Yii2 (ActiveForm и Bootstrap 4). */
+.help-block,
+.help-block-error,
+.invalid-feedback {
+    color: red;
+}
+
+/* Учитываем системную настройку уменьшения движения. */
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .pulse-button {
+        animation: none;
+    }
+}
+
+:root{--forest:#244b39;--leaf:#47755a;--cream:#f6f5ed;--sun:#f4c66b;--ink:#233b30}body{background:var(--cream);color:var(--ink);font-family:system-ui,Arial,sans-serif;line-height:1.6}.eco-nav,.eco-footer{background:var(--forest);color:white}.eco-nav .navbar-brand{font-weight:800;font-size:1.55rem}.eco-nav .navbar-nav .nav-link{color:#eef5e9}.eco-nav .navbar-nav .nav-link:hover{color:var(--sun)}.eco-footer{padding:24px 0}.hero{display:grid;grid-template-columns:1fr 1fr;background:#e2eadb;border-radius:22px;overflow:hidden;min-height:380px}.hero-copy{padding:48px 36px;align-self:center}.hero h1{font-size:clamp(2rem,4vw,3.4rem);font-weight:800;line-height:1.12;margin:16px 0}.hero-image{width:100%;height:100%;object-fit:cover}.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--leaf)}.eco-btn{background:var(--sun);color:var(--ink);font-weight:700;border-radius:9px;padding:12px 20px}.eco-btn:hover{background:#eab24a;color:var(--ink)}.section{margin:48px 0}.section h2,h1,h2{font-weight:750;margin-bottom:22px}.eco-card{background:white;border:1px solid #dce4d8;border-radius:15px;padding:24px;height:100%}.eco-card h3{font-size:1.25rem;font-weight:700;margin:10px 0}.eco-card p{color:#52675a;margin-bottom:0}.route-card{padding:0;overflow:hidden}.route-card img{width:100%;height:180px;object-fit:cover}.route-copy{padding:20px}.route-copy .btn{margin-top:12px}.eco-link,a{color:var(--leaf)}.cta{background:var(--forest);color:white;border-radius:16px;padding:32px;margin-bottom:20px}.breadcrumb{background:transparent;padding-left:0}.form-control{border-radius:8px}.btn-primary{background:var(--forest);border-color:var(--forest)}@media(max-width:767px){.hero{grid-template-columns:1fr}.hero-copy{padding:28px}.hero-image{height:240px}.section{margin:30px 0}}
+:root{--forest:#203c2c;--leaf:#42634b;--cream:#f8f7f2;--sun:#e7b85d;--ink:#20372a}body{font-family:Arial,sans-serif}.eco-nav{background:#fff;color:var(--ink);border-bottom:1px solid #e5e7df;padding:18px max(24px,calc((100% - 1110px)/2))}.eco-nav .navbar-brand,.eco-nav .navbar-nav .nav-link{color:var(--ink)}.eco-nav .navbar-nav .nav-link{font-size:.92rem;font-weight:600;padding:10px 13px}.eco-nav .navbar-nav .nav-link:hover,.eco-nav .navbar-nav .active>.nav-link{color:#68834d}.brand-icon{width:30px;height:30px;vertical-align:middle}.hero{grid-template-columns: .95fr 1.05fr;min-height:470px;background:#e9ede1;border-radius:26px}.hero-copy{padding:48px}.hero h1{font-size:clamp(2.5rem,4.8vw,4.1rem);letter-spacing:-.055em;font-weight:800}.hero-copy p{font-size:1.12rem;color:#526353;max-width:390px;margin:22px 0 28px}.hero-image{min-height:470px;object-position:center}.eco-btn{border-radius:30px;background:var(--forest);color:white;padding:13px 23px}.eco-btn:hover{background:#42634b;color:white}.secondary-btn{color:var(--forest);font-weight:700;padding:13px 12px}.section{margin:64px 0}.section h2{font-size:2.15rem;letter-spacing:-.045em}.eco-card{border:1px solid #e3e6dc;border-radius:20px;padding:28px;box-shadow:0 8px 25px #203c2c08}.feature-icon{width:48px;height:48px;padding:10px;background:#edf1e6;border-radius:14px;margin-bottom:12px}.route-card{padding:0;transition:transform .2s,box-shadow .2s}.route-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #203c2c18}.route-card img{height:225px}.route-copy{padding:24px}.eco-link{display:inline-block;font-weight:700;border-bottom:1px solid;padding:6px 0}.cta{padding:44px;border-radius:24px;background:#203c2c}.cta .eco-btn{background:var(--sun);color:var(--ink)}.eco-footer{background:#203c2c;color:#e6ebdf;padding:32px 0}.btn-primary{border-radius:24px;padding:10px 22px}main>h1{font-size:2.7rem;letter-spacing:-.04em;margin:24px 0 32px}@media(max-width:767px){.hero{grid-template-columns:1fr}.hero-copy{padding:30px}.hero-image{min-height:0;height:280px}.section{margin:40px 0}.cta{padding:28px}.eco-nav{padding:12px 16px}}
+/* Shared visual system */
+body{background:#f8f8f3;font-family:system-ui,-apple-system,Arial,sans-serif;color:#20372a}.container{max-width:1200px}.eco-nav{padding:16px max(24px,calc((100% - 1170px)/2));gap:16px}.nav-book{background:#e9c77e;color:#20372a;border-radius:40px;padding:10px 20px;font-weight:700;white-space:nowrap}.nav-book:hover{background:#dcb66a}.hero{background:#e8eddf;min-height:510px}.hero-image{min-height:510px}.hero-copy{padding:48px 42px}.hero h1{font-size:clamp(2.5rem,5vw,4.5rem)}.hero-copy .btn{margin-bottom:8px}.section{margin:72px 0}.page-intro{padding:42px 0 32px;max-width:760px}.page-intro h1,.contact-info h1{font-size:clamp(2.5rem,5vw,4rem);line-height:1.08;letter-spacing:-.055em;margin:14px 0 20px}.page-intro p,.lead-copy{font-size:1.12rem;color:#627064;max-width:570px}.photo-wrap{position:relative}.photo-tag{position:absolute;top:16px;left:16px;background:#fffef6;color:#20372a;border-radius:30px;padding:6px 13px;font-size:.8rem;font-weight:700}.bike-card .photo-wrap img{height:245px}.bike-card .route-copy{display:flex;flex-direction:column}.specs{border-top:1px solid #e4e8df;border-bottom:1px solid #e4e8df;padding:15px 0;margin:20px 0;color:#52675a;font-size:.92rem;line-height:2}.bike-card .specs img{width:19px;height:19px;vertical-align:middle;margin-right:7px}.price{font-size:1.8rem;font-weight:800;letter-spacing:-.04em}.price small{font-size:.9rem;font-weight:400;color:#627064}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start;padding:55px 0}.contact-info{padding:22px 0}.contact-info .lead-copy{margin-bottom:35px}.contact-item{display:flex;align-items:center;gap:16px;margin:22px 0}.contact-item img{width:46px;height:46px;padding:12px;background:#e7eddf;border-radius:14px}.contact-item p{margin:3px 0;color:#627064;font-size:.95rem}.form-panel{background:white;border:1px solid #e1e5dc;border-radius:24px;padding:36px;box-shadow:0 12px 40px #203c2c08}.form-panel h2{margin:8px 0;font-size:1.8rem;letter-spacing:-.04em}.form-panel>p{color:#627064;margin-bottom:26px}.form-panel label{font-size:.87rem;font-weight:650}.form-panel .form-control{background:#f7f8f4;border:1px solid #dce2d7;border-radius:10px;min-height:46px;padding:12px}.form-panel .form-control:focus{border-color:#68834d;box-shadow:0 0 0 3px #68834d22}.captcha-row{display:flex;align-items:center;gap:12px}.captcha-row img{max-width:120px}.contact-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#e8eddf;padding:30px 36px;border-radius:20px;margin:20px 0 45px}.contact-bottom h2{font-size:1.45rem;margin:0 0 8px}.contact-bottom p{margin:0;color:#52675a}.step-number{font-size:2.2rem;font-weight:800;color:#68834d}.faq{background:white;border:1px solid #e1e5dc;border-radius:12px;padding:18px 22px;margin:12px 0}.faq summary{font-weight:700;cursor:pointer}.faq p{margin:12px 0 0;color:#627064}.footer-link{color:#e9c77e}.footer-link:hover{color:white}@media(max-width:991px){.contact-grid{gap:28px}.eco-nav{padding:12px 20px}.nav-book{margin:8px 0}}@media(max-width:767px){.contact-grid{grid-template-columns:1fr;padding:20px 0}.form-panel{padding:22px}.contact-bottom{flex-direction:column;align-items:flex-start;padding:24px}.hero-image{min-height:0;height:290px}.hero-copy{padding:30px}.section{margin:40px 0}.page-intro{padding:25px 0}.contact-info{padding:0}}
+/* VELO: translucent water-inspired surfaces */
+:root{--forest:#24483e;--leaf:#426c5d;--ink:#203e35;--sun:#dce8b5}body{background-color:#f5f8f5;background-image:url("../images/contours.svg");background-size:720px 480px;background-repeat:repeat}.eco-nav{background:#f8fffbcc;backdrop-filter:blur(20px);border-bottom:1px solid #ffffff;box-shadow:0 5px 25px #24483e08}.eco-nav .navbar-brand{font-size:1.85rem;letter-spacing:-.09em;font-weight:900}.brand-icon{width:46px;height:32px;margin-right:5px}.nav-book{background:#dce8b5}.hero{background:linear-gradient(135deg,#ffffffa8,#e0f1e5a8);border:1px solid #fff;box-shadow:0 20px 65px #24483e12}.hero-image{border-radius:22px}.eco-card,.form-panel,.faq,.glass{background:linear-gradient(135deg,#ffffffc9,#f1faf5a6);border:1px solid #fff;backdrop-filter:blur(18px);box-shadow:0 12px 40px #24483e0c}.eco-card{border-radius:24px}.contact-grid{gap:64px;align-items:start}.contact-info{padding:36px 0}.contact-item img,.feature-icon{background:#dceee5;border:1px solid #fff}.form-panel{padding:38px;border-radius:30px}.form-panel .form-control{background:#ffffffa6;border:1px solid #c8ddd4;border-radius:13px}.contact-bottom{background:#ffffff85;border:1px solid white;backdrop-filter:blur(14px)}.rental-hero{background:url('../images/lake.jpg') center/cover;min-height:420px;border-radius:30px;padding:35px;display:flex;align-items:center}.rental-copy{max-width:550px;padding:38px;border-radius:25px;background:#f3faf1d9}.rental-copy h1{font-size:clamp(2.2rem,4vw,3.7rem);line-height:1.08;letter-spacing:-.055em;margin:15px 0}.rental-copy p{color:#426052;margin-bottom:25px}.step-number{color:#4b8270}.eco-footer,.cta{background:#24483e}.eco-btn{background:#24483e}.cta .eco-btn{background:#dce8b5}.section h2{margin-top:10px}.photo-tag{background:#f7fff0d9;backdrop-filter:blur(10px)}@media(max-width:767px){.rental-hero{padding:16px}.rental-copy,.form-panel{padding:23px}.contact-grid{gap:20px}.hero-image{border-radius:0}}
+
+/* Quiet topographic background and rental page */
+.rental-start{margin-top:24px}.rental-start h1{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;margin:10px 0 26px}.eco-card,.form-panel,.faq,.glass{background:rgba(255,255,255,.76);border:1px solid rgba(255,255,255,.95);backdrop-filter:blur(12px);box-shadow:0 8px 32px #24483e0d}.hero{background:#ffffffa8}.eco-nav{background:#f8fcf9ed}.contact-bottom{background:#ffffffb8}.faq{border-color:#e0e9e3}
+
+/* Administration and account pages */
+.admin-index { padding: 20px 0 48px; }
+.admin-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:24px; margin:18px 0 46px; }
+.admin-heading h1 { font-size:clamp(2rem,4.5vw,3.3rem); letter-spacing:-.05em; margin-bottom:12px; }
+.admin-heading p { color:#52675a; margin:0; }
+.admin-identity { display:inline-flex; align-items:center; gap:8px; background:#e5f0e5; border-radius:40px; padding:10px 16px; color:#24483e; font-weight:700; white-space:nowrap; }
+.admin-identity img { width:20px; height:20px; }
+.admin-index h2 { font-size:1.5rem; margin:20px 0; letter-spacing:-.025em; }
+.admin-card { display:flex; flex-direction:column; gap:12px; min-height:242px; color:var(--ink); text-decoration:none; transition:transform .2s,box-shadow .2s; }
+.admin-card h3,.admin-directory h3 { margin:0; font-size:1.23rem; }
+.admin-card p,.admin-directory p { margin:0; }
+.admin-icon { width:48px; height:48px; padding:10px; border-radius:14px; background:#dceee5; }
+.admin-card-link { margin-top:auto; display:flex; justify-content:space-between; align-items:center; font-weight:700; color:var(--leaf); }
+.admin-card-link img,.admin-directory>img { width:23px; height:23px; }
+.admin-directory { display:flex; justify-content:space-between; align-items:center; gap:16px; color:var(--ink); text-decoration:none; transition:transform .2s,box-shadow .2s; }
+.admin-directory p { margin-top:6px; }
+.admin-card:hover,.admin-directory:hover { transform:translateY(-3px); box-shadow:0 12px 30px #24483e16; text-decoration:none; color:var(--ink); }
+.admin-card:focus-visible,.admin-directory:focus-visible { outline:2px solid #426c5d; outline-offset:3px; }
+.auth-page { display:flex; justify-content:center; align-items:center; min-height:65vh; padding:32px 0; }
+.auth-card { width:100%; max-width:465px; height:auto; padding:36px; }
+.auth-card h1 { font-size:2.1rem; letter-spacing:-.04em; }
+.auth-card p { margin:0 0 20px; }
+.auth-card .form-control { min-height:46px; border-radius:12px; background:#ffffffc9; border-color:#c8ddd4; }
+.auth-card .btn-success { width:100%; border-radius:28px; background:#24483e; border-color:#24483e; padding:12px; }
+.eco-nav .navbar-nav { flex-wrap:wrap; }
+.eco-nav .navbar-nav .nav-link { padding:8px 9px; }
+.eco-nav .velo-account-link { max-width:220px; overflow-wrap:anywhere; }
+@media(max-width:1199px) { .eco-nav .navbar-nav .nav-link { padding:9px 0; } .eco-nav .velo-account-link { max-width:none; } }
+@media(max-width:575px) { .admin-heading { flex-direction:column; margin-bottom:28px; } .auth-card{padding:24px;} }
